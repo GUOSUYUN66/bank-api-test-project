@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn>=0.29
+requests>=2.31
+pytest>=8.0
+pytest-html>=4.1
+# PyCharm 2023.1 打包工具依赖 pkg_resources，setuptools 81+ 已移除，需固定 <81
+setuptools<81

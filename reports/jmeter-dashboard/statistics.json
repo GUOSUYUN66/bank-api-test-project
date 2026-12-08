@@ -1,0 +1,50 @@
+{
+  "POST-转账交易" : {
+    "transaction" : "POST-转账交易",
+    "sampleCount" : 1280,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 904.7921874999995,
+    "medianResTime" : 955.5,
+    "minResTime" : 45.0,
+    "maxResTime" : 1224.0,
+    "pct1ResTime" : 1068.0,
+    "pct2ResTime" : 1109.0,
+    "pct3ResTime" : 1160.38,
+    "throughput" : 21.150033046926634,
+    "receivedKBytesPerSec" : 5.6603511752313285,
+    "sentKBytesPerSec" : 5.390779907468605
+  },
+  "GET-余额查询" : {
+    "transaction" : "GET-余额查询",
+    "sampleCount" : 9950,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 290.6418090452281,
+    "medianResTime" : 204.0,
+    "minResTime" : 3.0,
+    "maxResTime" : 5179.0,
+    "pct1ResTime" : 566.0,
+    "pct2ResTime" : 805.4499999999989,
+    "pct3ResTime" : 1523.0,
+    "throughput" : 164.06958529145024,
+    "receivedKBytesPerSec" : 43.089087234108334,
+    "sentKBytesPerSec" : 28.199459971968007
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 11230,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 360.6429207479954,
+    "medianResTime" : 237.0,
+    "minResTime" : 3.0,
+    "maxResTime" : 5179.0,
+    "pct1ResTime" : 925.0,
+    "pct2ResTime" : 1022.0,
+    "pct3ResTime" : 1496.0,
+    "throughput" : 185.1760244043202,
+    "receivedKBytesPerSec" : 48.73777143107428,
+    "sentKBytesPerSec" : 33.579128534916315
+  }
+}

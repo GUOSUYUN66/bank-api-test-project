@@ -1,0 +1,31 @@
+{
+  "GET-余额查询": {
+    "samples": 9950,
+    "errors": 0,
+    "error_pct": 0.0,
+    "avg_ms": 290.6,
+    "min_ms": 3,
+    "max_ms": 5179,
+    "p90_ms": 566,
+    "p95_ms": 805,
+    "p99_ms": 1523,
+    "tps": 164.1
+  },
+  "POST-转账交易": {
+    "samples": 1280,
+    "errors": 0,
+    "error_pct": 0.0,
+    "avg_ms": 904.8,
+    "min_ms": 45,
+    "max_ms": 1224,
+    "p90_ms": 1068,
+    "p95_ms": 1109,
+    "p99_ms": 1160,
+    "tps": 21.1
+  },
+  "total": {
+    "samples": 11230,
+    "duration_s": 60.6,
+    "tps": 185.2
+  }
+}

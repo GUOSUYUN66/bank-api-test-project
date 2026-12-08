@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+
+# 运行时产物
+data/bank.db
+reports/*.log
+
+# IDE
+.idea/
